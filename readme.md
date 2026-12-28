@@ -1,18 +1,95 @@
-# 💫 About Me:
-🔭 Currently working on: Cloud + DevOps projects (AWS, Terraform/OpenTofu)<br><br>👯 Collaborating on: DevOps automation & backend systems<br><br>🌱 Learning: Jenkins CI/CD, AWS, Terraform<br><br>💬 Ask me about: Backend (Node/TS), DevOps, Cloud<br><br>⚡ Fun fact: I’m a Backend + DevOps + Cloud hybrid engineerps + Cloud hybrid engineer — I love building systems end-to-end, from writing APIs to deploying them on automated, scalable cloud infrastructure.
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/hero-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="./assets/hero-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <img src="./assets/hero-light.svg" width="100%" alt="Abdul Aziz Aman. A Terraform plan updating one resource, engineer.aziz: role changes from backend, devops and cloud to forward deployed engineer; starts from a customer's problem instead of a written spec; stops when it runs in their production instead of when it merges.">
+</picture>
+</p>
 
+I'm a **Forward Deployed Engineer**. I work directly with customers to find the real problem, build the software that solves it, and get it running in their environment.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/@aziz-aman97) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/@abdul-aziz-aman) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@azizaman) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@AmanaaaAzi26316) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:azizamanaaa97@gmail.com) 
+I came up through backend, DevOps and cloud, so I can write the API, provision what it runs on, and debug it once it's live.
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Bun](https://img.shields.io/badge/Bun-%23000000.svg?style=for-the-badge&logo=bun&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Azizaman&theme=aura&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Azizaman&theme=aura&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Azizaman&theme=aura&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
+## How I work
 
----
-[![](https://visitcount.itsvg.in/api?id=Azizaman&icon=0&color=0)](https://visitcount.itsvg.in)
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/route-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="./assets/route-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/route-dark.svg">
+  <img src="./assets/route-light.svg" width="100%" alt="A route that crosses between the customer's side and mine. Listen, on their side: find the real problem. Prototype, on mine: something they can click. Demo, on theirs: get corrected early. Harden, on mine: infra, CI, alerts. Hand over, on theirs: live, monitored, documented.">
+</picture>
+</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!--
+## Selected work
+
+**[repo-name](https://github.com/Azizaman/repo-name)**: what it does, and for whom.
+The hard part was ____. Built with ____.
+
+**[repo-name](https://github.com/Azizaman/repo-name)**: what it does, and for whom.
+The hard part was ____. Built with ____.
+-->
+
+## What I reach for
+
+| When I need to | I use |
+| :-- | :-- |
+| **Build the service** | TypeScript, JavaScript, Node.js, Bun, Python, FastAPI |
+| **Put a UI on it** | React, Next.js, Tailwind CSS |
+| **Store the data** | MySQL, MariaDB, DynamoDB, Redis, Firebase, Prisma |
+| **Get a demo live today** | Vercel, Render |
+| **Provision the real thing** | Terraform, OpenTofu, AWS, Azure, Google Cloud |
+| **Ship and run it** | Docker, Kubernetes, Jenkins, Nginx, Apache |
+| **Know when it breaks** | Prometheus, Grafana |
+
+<!-- live:start -->
+<!-- live:end -->
+
+## On-call runbook
+
+<details>
+<summary><b>"It works on my machine."</b></summary>
+
+<br>
+
+1. Congratulate the machine.
+2. Diff the two environments: versions, env vars, network, permissions.
+3. Put the difference in Terraform or the Dockerfile so it can't come back.
+
+</details>
+
+<details>
+<summary><b>"The app is slow."</b></summary>
+
+<br>
+
+1. Ask which screen, which user, and since when.
+2. Open Grafana before opening the code.
+3. Fix the slowest thing. Measure again. Resist rewriting it.
+
+</details>
+
+<details>
+<summary><b>"Can we have it by Friday?"</b></summary>
+
+<br>
+
+1. Ask what happens on Friday.
+2. Build the part that Friday needs.
+3. Never deploy it on Friday.
+
+</details>
+
+## Get in touch
+
+<pre>
+<b>Apply complete! Resources: 0 added, 1 changed, 0 destroyed.</b>
+
+Outputs:
+
+email    = "<a href="mailto:azizamanaaa97@gmail.com">azizamanaaa97@gmail.com</a>"
+linkedin = "<a href="https://www.linkedin.com/in/abdul-aziz-aman">in/abdul-aziz-aman</a>"
+x        = "<a href="https://x.com/AmanaaaAzi26316">@AmanaaaAzi26316</a>"
+</pre>
