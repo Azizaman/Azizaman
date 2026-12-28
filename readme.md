@@ -45,6 +45,28 @@ The hard part was ____. Built with ____.
 | **Know when it breaks** | Prometheus, Grafana |
 
 <!-- live:start -->
+
+## Uptime
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
+  <img src="./assets/activity-light.svg" width="100%" alt="11 contributions across 4 of the last 90 days">
+</picture>
+
+11 contributions across 4 of the last 90 days. One bar per day, today on the right.
+
+## Latest pushes
+
+| Repo | What it is | Language |
+| :-- | :-- | :-- |
+| **[git-from-scratch](https://github.com/Azizaman/git-from-scratch)** |  | TypeScript |
+| **[portfolio-website](https://github.com/Azizaman/portfolio-website)** |  | TypeScript |
+| **[jerney-manifestes](https://github.com/Azizaman/jerney-manifestes)** |  | Shell |
+| **[jerney-code](https://github.com/Azizaman/jerney-code)** |  | JavaScript |
+| **[jenkins-project](https://github.com/Azizaman/jenkins-project)** |  | Java |
+
+<sub>Rebuilt daily by [a small script](./scripts/update_profile.py) in this repo.</sub>
+
 <!-- live:end -->
 
 ## On-call runbook
